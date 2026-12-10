@@ -1,7 +1,7 @@
 {
   "configurations": [
     {
-      "name": "Debug Application",
+      "name": "Debug Application (stutil)",
       "cwd": "${workspaceFolder}/app",
       "executable": "./firmware.elf",
       "servertype": "stutil",
@@ -9,19 +9,16 @@
       "type": "cortex-debug",
       "device": "STM32F446RE",
       "runToEntryPoint": "main",
-      "interface": "swd",
       "preLaunchTask": "build_debug"
     },
     {
-      "name": "Attach to active",
+      "name": "Attach to active (stutil)",
       "cwd": "${workspaceFolder}/app",
       "executable": "./firmware.elf",
       "servertype": "stutil",
       "request": "attach",
       "type": "cortex-debug",
-      "device": "STM32F446RE",
-      "runToEntryPoint": "main",
-      "interface": "swd"
+      "device": "STM32F446RE"
     }
   ]
 }
