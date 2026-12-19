@@ -15,14 +15,13 @@ static void gpio_setup(void){
 int main(void) {
   system_setup();
   gpio_setup();
-  systick_setup(); 
 
-  uint64_t start_time = get_ticks();
+  uint64_t start_time = system_get_ticks();
 
   while(1) {
-    if(get_ticks() - start_time >= 1000) { //check if 1 second has passed
+    if(system_get_ticks() - start_time >= 1000) { //check if 1 second has passed
       gpio_toggle(LED_PORT, LED_PIN); //toggle pin 5 of port A
-      start_time = get_ticks(); //reset start time
+      start_time = system_get_ticks(); //reset start time
     }
 
   }
